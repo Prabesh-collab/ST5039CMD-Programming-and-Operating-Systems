@@ -1,0 +1,5 @@
+int=42 size=4
+float=3.50 size=4
+double=9.25 size=8
+char=A size=1
+INT_MIN=-2147483648 INT_MAX=2147483647
