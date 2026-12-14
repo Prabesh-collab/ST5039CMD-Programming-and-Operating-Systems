@@ -19,10 +19,6 @@ All labs are independent C programs with GCC and Docker build paths.
 15. **Lab-12-Threads-Concurrency** — pthread workers, shared state and mutex protection.
 16. **Lab-13-Files-Deadlocks** — file streams and deadlock conditions/prevention.
 
-## Evidence
-
-Every lab includes expected-output material and generated terminal-evidence screenshots. Runtime-dependent values are deliberately environment-dependent and should be replaced with actual execution evidence in a submitted report.
-
 ## Build standard
 
 GCC is used with warnings enabled and C11. Docker uses a GCC base image so the same build path can be reproduced in a Linux container.
