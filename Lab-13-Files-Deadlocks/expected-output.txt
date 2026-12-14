@@ -1,0 +1,3 @@
+Read: ST5039CMD file I/O demonstration
+File removed.
+Deadlock prevention: impose a fixed resource ordering.
