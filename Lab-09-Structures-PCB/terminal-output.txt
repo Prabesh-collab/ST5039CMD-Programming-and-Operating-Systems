@@ -1,0 +1,11 @@
+Lab: Lab-09-Structures-PCB
+Host: PRABESH-TAMANG
+User: Lenovo
+================================
+sha256:c762699c35456136b6128827520dd0d6bca7debf07bb9f17397e218b64b12caf
+PID=1234
+State=RUNNING
+Program counter=4096
+Name=demo-process
+Build: PASSED
+Run: PASSED

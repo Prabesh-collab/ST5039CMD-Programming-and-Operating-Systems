@@ -1,0 +1,10 @@
+Lab: Lab-08-Arrays-Strings-IO
+Host: PRABESH-TAMANG
+User: Lenovo
+================================
+sha256:963147ee42123e71bb9b6f27c83f4f6cf4318762134b7a30f95a43ef77c3c273
+Array: 10 20 30 40 50
+Enter a line: String: 10
+Length: 2
+Build: PASSED
+Run: PASSED

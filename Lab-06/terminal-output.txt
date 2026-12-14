@@ -1,0 +1,10 @@
+Lab: Lab-06
+Host: PRABESH-TAMANG
+User: Lenovo
+================================
+sha256:b7a5aa118395e5cbfb0a9b288b42966152a7790af3c4d0633ca07be49cc0853b
+5! = 120
+max(7,2,9) = 9
+29 prime = yes
+Build: PASSED
+Run: PASSED

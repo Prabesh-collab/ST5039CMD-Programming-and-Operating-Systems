@@ -1,0 +1,9 @@
+Lab: Lab-10-Dynamic-Memory
+Host: PRABESH-TAMANG
+User: Lenovo
+================================
+sha256:d7f1b36233140e477d1e4c28702a1c76f737fab1e5e069787ce5045189258ae5
+Allocated 5 integers: 10 20 30 40 50 
+Memory released.
+Build: PASSED
+Run: PASSED

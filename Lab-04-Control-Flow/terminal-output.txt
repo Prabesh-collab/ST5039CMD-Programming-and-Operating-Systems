@@ -1,0 +1,18 @@
+Lab: Lab-04-Control-Flow
+Host: PRABESH-TAMANG
+User: Lenovo
+================================
+sha256:799bc66b254919de520bce9053d2215ff908e0b3fc7970d71ed6d1a52a666861
+Enter a positive integer: 7 is odd
+7 x 1 = 7
+7 x 2 = 14
+7 x 3 = 21
+7 x 4 = 28
+7 x 5 = 35
+7 x 6 = 42
+7 x 7 = 49
+7 x 8 = 56
+7 x 9 = 63
+7 x 10 = 70
+Build: PASSED
+Run: PASSED

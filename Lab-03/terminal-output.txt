@@ -1,0 +1,12 @@
+Lab: Lab-03
+Host: PRABESH-TAMANG
+User: Lenovo
+================================
+sha256:977f39272705e7fd3c0c273f2b5bd12ce2656b4adf20a38635c427a09755dddd
+int=42 size=4
+float=3.50 size=4
+double=9.25 size=8
+char=A size=1
+INT_MIN=-2147483648 INT_MAX=2147483647
+Build: PASSED
+Run: PASSED
