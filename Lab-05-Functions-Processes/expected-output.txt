@@ -1,0 +1,3 @@
+add(4,5)=9
+child: exec completed
+parent PID=12345 child PID=12346
