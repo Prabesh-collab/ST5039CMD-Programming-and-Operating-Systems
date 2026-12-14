@@ -37,8 +37,4 @@ docker run --rm -it <lab-image>
 
 For the threading lab, GCC is invoked with `-pthread`.
 
-## Screenshots
-
-Each lab includes a `screenshots/terminal-output.svg` generated terminal-evidence image. These images document the expected form of the execution output; machine-dependent values such as PIDs and memory addresses must be replaced with real observations when completing a report.
-
 See [LAB_INDEX.md](LAB_INDEX.md) for the complete lab index and verification notes.
