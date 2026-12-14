@@ -1,8 +1,0 @@
-Lab: Lab-11-Processes-System-Calls-IPC
-Host: PRABESH-TAMANG
-User: Lenovo
-================================
-sha256:fc35406cdd59037f93b6b1787373c1d65ad1371e1240cfa3f3a7fc7f85f20544
-Parent received: hello from child
-Build: PASSED
-Run: PASSED

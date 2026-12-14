@@ -1,9 +1,0 @@
-Lab: Lab-02
-Host: PRABESH-TAMANG
-User: Lenovo
-================================
-sha256:6b5015d53b0998c66e3742b389f56670cf6c98c7dcb5c5b92514deddb5feffe5
-Enter an integer: PID: 1
-Entered value: 5
-Build: PASSED
-Run: PASSED
