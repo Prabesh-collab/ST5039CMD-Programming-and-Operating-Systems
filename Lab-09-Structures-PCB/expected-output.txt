@@ -1,0 +1,4 @@
+PID=1234
+State=RUNNING
+Program counter=4096
+Name=demo-process
