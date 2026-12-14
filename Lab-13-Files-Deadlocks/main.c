@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){const char*name="lab13_demo.txt";FILE*f=fopen(name,"w");if(!f)return 1;fputs("ST5039CMD file I/O demonstration\n",f);fclose(f);f=fopen(name,"r");if(!f)return 1;char line[128];if(fgets(line,sizeof line,f))printf("Read: %s",line);fclose(f);remove(name);puts("File removed.");puts("Deadlock prevention: impose a fixed resource ordering.");return 0;}
