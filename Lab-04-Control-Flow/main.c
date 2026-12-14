@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){int n;printf("Enter a positive integer: ");if(scanf("%d",&n)!=1||n<1){puts("Invalid input");return 1;}printf("%d is %s\n",n,n%2?"odd":"even");for(int i=1;i<=10;i++)printf("%d x %d = %d\n",n,i,n*i);return 0;}
