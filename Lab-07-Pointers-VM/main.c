@@ -1,2 +1,0 @@
-#include <stdio.h>
-int main(void){int value=42;int*ptr=&value;printf("value=%d\n",value);printf("address=%p\n",(void*)&value);printf("pointer=%p\n",(void*)ptr);printf("dereference=%d\n",*ptr);puts("Each process observes its own virtual address space.");return 0;}
