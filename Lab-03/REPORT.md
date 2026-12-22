@@ -1,13 +1,17 @@
-# Lab-03 — Report
+# Lab 3 Report
 
 ## Aim
-Implement c data types, variables, operators and limits.
 
-## Method
-Compile with GCC using warnings enabled, then execute locally or inside Docker. Compare the real output with the expected behaviour.
+The purpose of this lab was to work with basic C data types, variables and operators.
+
+## Work done
+
+I used different values and operators in the program and checked the output after compiling it with GCC. The limits of the data types were also part of the exercise.
 
 ## Result
-The program demonstrates the target concept in an isolated lab directory.
 
-## Conclusion
-The implementation is reproducible with GCC and Docker.
+The program compiled successfully and produced the expected output.
+
+## What I learned
+
+This lab helped me understand how different C data types store values and why choosing the right type matters when writing a program.
